@@ -1,0 +1,32 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Archivos sensibles
+.env
+*.env
+
+# Archivos temporales
+__pycache__/
+*.pyc
+*.pyo
+
+# Mapeos internos de módulos y pruebas (confidencial)
+src/impact_ai/module_test_map.json
+
+# Modelos entrenados (no se versionan por confidencialidad)
+models/*
+!models/README.md
+
+# Datos del proyecto (no se versionan por confidencialidad)
+data/*
+!data/README.md
+
+# Archivos de salida, logs y artefactos
+*.log
+outputs/
+artifacts/
+
+# Configuración del editor
+.vscode/
