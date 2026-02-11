@@ -19,6 +19,9 @@ src/impact_ai/module_test_map.json
 models/*
 !models/README.md
 
+# Modelos entrenados dentro del código 
+src/models/*
+
 # Datos del proyecto (no se versionan por confidencialidad)
 data/*
 !data/README.md
